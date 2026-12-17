@@ -34,7 +34,7 @@
 
 <img src="https://img.shields.io/badge/📍_Istanbul-Türkiye-22D3EE?style=for-the-badge&labelColor=0D1117" alt="Location"/>
 
-<img src="https://img.shields.io/badge/🦾_Young_Mentor-Team_9545-A855F7?style=for-the-badge&labelColor=0D1117" alt="Young Mentor"/>
+<img src="https://img.shields.io/badge/🦾_Young_Mentor-Team_9545-A855F7?style=for-the-badge&labelColor=0D1117" alt="Mentor"/>
 
 </div>
 
